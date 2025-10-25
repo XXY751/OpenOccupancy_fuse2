@@ -35,7 +35,7 @@ input_modality = dict(
 occ_path        = "data/nuScenes-Occupancy"
 depth_gt_path   = "data/depth_gt"
 data_root       = "data/nuscenes/"
-train_ann_file  = "data/nuscenes/nuscenes_infos_train_20.pkl"
+train_ann_file  = "data/nuscenes/nuscenes_infos_train_2.pkl"
 val_ann_file    = "data/nuscenes/nuscenes_infos_val.pkl"
 dataset_type    = 'NuscOCCDataset'
 
@@ -369,7 +369,7 @@ lr_config = dict(
     min_lr_ratio=1e-3
 )
 
-runner = dict(type='EpochBasedRunner', max_epochs=1)
+runner = dict(type='EpochBasedRunner', max_epochs=50)
 
 find_unused_parameters = False
 
