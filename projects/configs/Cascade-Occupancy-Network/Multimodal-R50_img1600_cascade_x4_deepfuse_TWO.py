@@ -191,13 +191,13 @@ model = dict(
             voxel_size=voxel_size,
             code_size=7
         ),
-        separate_head=dict(type='SeparateHead', init_bias=0.1, final_kernel=1),
+        separate_head=dict(type='SeparateHead', init_bias=-2.19, final_kernel=1),
         loss_cls=dict(
             type='GaussianFocalLoss',
             reduction='mean',
             loss_weight=0.01
         ),
-        loss_bbox=dict(type='L1Loss', reduction='mean', loss_weight=0.25),
+        loss_bbox=dict(type='L1Loss', reduction='mean', loss_weight=0.15),
         train_cfg=dict(
             grid_size=[
                 int((point_cloud_range[3]-point_cloud_range[0]) / voxel_size[0]),
